@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local test memory/ (the skill itself creates this in user projects)
+demo-output/
+
+# Local Claude Code state (we ship templates only)
+.claude/
