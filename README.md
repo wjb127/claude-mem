@@ -1,5 +1,7 @@
 # claude-mem
 
+> Part of [**claude-skills**](https://github.com/wjb127/claude-skills) — install everything with `/plugin marketplace add wjb127/claude-skills`
+
 **A Claude Code skill for per-project external memory — split your project knowledge into bite-sized markdown chapters, recall only what you need.**
 
 **프로젝트별 외장 기억소 Claude Code 스킬 — 프로젝트 지식을 작은 마크다운 챕터로 쪼개 저장하고, 필요한 챕터만 호출.**
